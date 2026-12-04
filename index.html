@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffeab3">
+  <title>Al-Hameed | அல்ஹமீது – Healthy Tamil Food &amp; Health Mixes</title>
+  <meta name="description" content="Kanji podi with 13 grains, paruthipaal mix, dosa flour and murukku flour. All natural, no preservatives. Ask or order on WhatsApp. உணவே மருந்து.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/kanji-hero.jpg">
+
+  <!-- Link preview (WhatsApp, Facebook, etc.). After deploying, change og:image and og:url to full https:// addresses on your domain, or WhatsApp will not show the picture. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Al-Hameed">
+  <meta property="og:title" content="Al-Hameed | அல்ஹமீது – Healthy Tamil Food">
+  <meta property="og:description" content="Kanji podi, paruthipaal mix, dosa flour and murukku flour. All natural, no preservatives. Ask or order on WhatsApp.">
+  <meta property="og:image" content="images/kanji-hero.jpg">
+  <meta property="og:image:alt" content="Al-Hameed Navadhaniya Kanji Podi pack with grains">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:locale:alternate" content="ta_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Al-Hameed Home">
+      <span class="brand-crest" aria-hidden="true">AH</span>
+      <span class="brand-wordmark">
+        <strong data-i18n="brandName">Al-Hameed</strong>
+        <small data-i18n="brandSub">உணவே மருந்து</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#products" data-i18n="navProducts">Products</a>
+      <a href="#benefits" data-i18n="navBenefits">Health Benefits</a>
+      <a href="#story" data-i18n="navStory">Our Story</a>
+      <a href="#why" data-i18n="navWhy">Why Al-Hameed</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+
+    <div class="header-tools">
+      <div class="lang-switch" role="group" aria-label="Language toggle">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="ta">தமிழ்</button>
+      </div>
+
+      <a class="btn btn-wa btn-compact nav-wa-btn" href="#" data-wa-preset="general">
+        <svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>
+        <span data-i18n="navWa">WhatsApp</span>
+      </a>
+
+      <button type="button" class="burger-btn" id="burgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-Down Navigation -->
+  <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+  <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    <a href="#home" data-i18n="navHome">Home</a>
+    <a href="#products" data-i18n="navProducts">Products</a>
+    <a href="#benefits" data-i18n="navBenefits">Health Benefits</a>
+    <a href="#story" data-i18n="navStory">Our Story</a>
+    <a href="#why" data-i18n="navWhy">Why Al-Hameed</a>
+    <a href="#contact" data-i18n="navContact">Contact</a>
+    <a class="btn btn-wa btn-full" href="#" data-wa-preset="general">
+      <svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>
+      <span data-i18n="heroWaBtn">Enquire &amp; Order on WhatsApp</span>
+    </a>
+  </nav>
+
+  <!-- 1. Hero Section -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div class="hero-content">
+        <span class="pill-kicker" data-i18n="heroKicker">Traditional Tamil Food · உணவே மருந்து</span>
+        <h1 data-i18n="heroTitle">Healthy Tamil Food for Every Home.</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Kanji podi with 13 grains, paruthipaal mix, dosa flour and murukku flour. All natural, no preservatives. Available in 100 g and 250 g packs. Ask or order on WhatsApp.
+        </p>
+
+        <div class="hero-cta-row">
+          <a class="btn btn-primary btn-lg" href="#products" data-i18n="heroExploreBtn">See Our Products</a>
+          <a class="btn btn-wa btn-lg" href="#" data-wa-preset="hero">
+            <svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>
+            <span data-i18n="heroWaBtn">Enquire &amp; Order on WhatsApp</span>
+          </a>
+        </div>
+
+        <ul class="hero-trust-row">
+          <li>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.4 7.4a1 1 0 0 1-1.4 0L3.3 9.5a1 1 0 1 1 1.4-1.4l3.9 3.9 6.7-6.7a1 1 0 0 1 1.4 0z"/></svg>
+            <span data-i18n="trust1">100% Natural</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.4 7.4a1 1 0 0 1-1.4 0L3.3 9.5a1 1 0 1 1 1.4-1.4l3.9 3.9 6.7-6.7a1 1 0 0 1 1.4 0z"/></svg>
+            <span data-i18n="trust2">No Preservatives</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.4 7.4a1 1 0 0 1-1.4 0L3.3 9.5a1 1 0 1 1 1.4-1.4l3.9 3.9 6.7-6.7a1 1 0 0 1 1.4 0z"/></svg>
+            <span data-i18n="trust3">FSSAI Registered</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-showcase">
+        <div class="slider" id="heroSlider" aria-roledescription="carousel" aria-label="Al-Hameed products">
+          <div class="slides">
+            <figure class="slide active" data-wa="Hello Al-Hameed! I want to order Navadhaniya Kanji Podi. Please share the price, pack sizes and delivery details.">
+              <img src="images/kanji-hero.jpg" alt="Al-Hameed Navadhaniya Kanji Podi pack with grains">
+              <figcaption><b>Kanji Podi</b><span>நவதானிய கஞ்சி பொடி</span><em class="slide-packs">100 g · 250 g</em></figcaption>
+            </figure>
+            <figure class="slide" data-wa="Hello Al-Hameed! I want to order Paruthipaal Mix. Please share the price, pack sizes and delivery details.">
+              <img src="images/paruthipaal.jpg" alt="Al-Hameed Paruthipaal mix with a glass of paruthipaal">
+              <figcaption><b>Paruthipaal Mix</b><span>பருத்திப்பால் கலவை</span><em class="slide-packs">250 g</em></figcaption>
+            </figure>
+            <figure class="slide" data-wa="Hello Al-Hameed! I want to order Murukku Maavu. Please share the price, pack sizes and delivery details.">
+              <img src="images/murukku.jpg" alt="Al-Hameed Murukku Maavu pack with crispy murukku" style="object-position:center 25%">
+              <figcaption><b>Murukku Maavu</b><span>முறுக்கு மாவு</span><em class="slide-packs">250 g</em></figcaption>
+            </figure>
+            <a class="slide-order" href="#" target="_blank" rel="noopener" aria-label="Order this product on WhatsApp">
+              <svg aria-hidden="true"><use href="#wa"/></svg>
+            </a>
+          </div>
+          <div class="slider-thumbs" role="tablist" aria-label="Choose a product">
+            <button type="button" class="thumb active" role="tab" aria-label="Kanji Podi"><img src="images/kanji-hero.jpg" alt=""></button>
+            <button type="button" class="thumb" role="tab" aria-label="Paruthipaal Mix"><img src="images/paruthipaal.jpg" alt=""></button>
+            <button type="button" class="thumb" role="tab" aria-label="Murukku Maavu"><img src="images/murukku.jpg" alt="" style="object-position:center 25%"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Heritage Trust Band -->
+  <section class="trust-band" aria-label="Al-Hameed quality pillars">
+    <div class="wrap trust-band-grid">
+      <div class="tb-item">
+        <strong>13</strong>
+        <span data-i18n="band1">Whole Grains &amp; Dals</span>
+      </div>
+      <div class="tb-item">
+        <strong>100%</strong>
+        <span data-i18n="band2">Natural Ingredients</span>
+      </div>
+      <div class="tb-item">
+        <strong>0%</strong>
+        <span data-i18n="band3">Preservatives &amp; Colours</span>
+      </div>
+      <div class="tb-item">
+        <strong>FSSAI</strong>
+        <span data-i18n="band4">Registered Food Safety</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product name marquee (brand names are bilingual by nature) -->
+  <div class="marquee-wrap">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Murukku Maavu · முறுக்கு மாவு</span>
+      <span>Navadhaniya Kanji Podi · நவதானிய கஞ்சி பொடி</span>
+      <span>Paruthipaal Mix · பருத்திப்பால் கலவை</span>
+      <span>Adai Dosa Maavu · அடை தோசை மாவு</span>
+      <span>Ulundhu Kanji Podi · உளுந்து கஞ்சி பொடி</span>
+      <span>Murukku Maavu · முறுக்கு மாவு</span>
+      <span>Navadhaniya Kanji Podi · நவதானிய கஞ்சி பொடி</span>
+      <span>Paruthipaal Mix · பருத்திப்பால் கலவை</span>
+      <span>Adai Dosa Maavu · அடை தோசை மாவு</span>
+      <span>Ulundhu Kanji Podi · உளுந்து கஞ்சி பொடி</span>
+    </div>
+  </div>
+  </div>
+
+  <!-- 2. Products Collection Section -->
+  <section class="section" id="products">
+    <div class="wrap">
+      <header class="section-header">
+        <span class="eyebrow-tag" data-i18n="prodEyebrow">OUR PRODUCTS</span>
+        <h2 data-i18n="prodHeading">Our Traditional Foods</h2>
+        <p data-i18n="prodSub">
+          See what each product does for your health and choose a pack size. Tap "Enquire &amp; Order" to ask a question or buy on WhatsApp, and we confirm the price and delivery with you.
+        </p>
+      </header>
+
+      <div class="category-tabs" role="tablist" aria-label="Filter products by category">
+        <button type="button" class="cat-tab active" data-cat="all" data-i18n="catAll">All Products (6)</button>
+        <button type="button" class="cat-tab" data-cat="health" data-i18n="catHealth">Kanji &amp; Health Mixes (3)</button>
+        <button type="button" class="cat-tab" data-cat="flour" data-i18n="catFlour">Dosa &amp; Murukku Flours (3)</button>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <!-- 3. 13-Grain Benefits Section -->
+  <section class="section section-tinted" id="benefits">
+    <div class="wrap">
+      <header class="section-header">
+        <span class="eyebrow-tag" data-i18n="benEyebrow">HEALTHY FOOD</span>
+        <h2 data-i18n="benHeading">13 Grains. One Tradition. Good Health Every Day.</h2>
+        <p data-i18n="benSub">
+          Millets, dals, red rice and spices from South India, mixed together to give the whole family healthy food every day.
+        </p>
+      </header>
+
+      <div class="grains-showcase">
+        <div class="grains-photo-panel">
+          <div class="grains-img-box">
+            <img src="images/grains-wheel.jpg" alt="Assortment of traditional whole millets, pulses, red rice, nuts and spices" loading="lazy">
+          </div>
+          <p class="grains-note" data-i18n="grainsImgNote">Millets, dals, red rice and spices</p>
+        </div>
+
+        <div class="grains-benefits-panel">
+          <div class="nutri-cards" id="nutriCards"></div>
+          <div class="grain-pill-list" id="grainPills"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Our Story Section -->
+  <section class="section" id="story">
+    <div class="wrap story-grid">
+      <div class="story-media">
+        <img src="images/grains-piles.jpg" alt="Carefully selected whole grains and pulses" loading="lazy">
+      </div>
+      <div class="story-copy">
+        <span class="eyebrow-tag" data-i18n="storyEyebrow">OUR STORY</span>
+        <h2 data-i18n="storyHeading">Made with Tamil Kitchen Wisdom</h2>
+        <p data-i18n="storyP1">
+          At Al-Hameed, we believe everyday food should keep the body healthy, just like our elders said: "Unave Marundhu" (food is medicine).
+        </p>
+        <p data-i18n="storyP2">
+          We make our kanji podi, paruthipaal mix, dosa flours and murukku maavu in small batches with care, so you get the real taste and natural goodness in every pack.
+        </p>
+        <div class="story-highlights">
+          <div>
+            <strong data-i18n="storyStat1Title">Traditional Taste</strong>
+            <span data-i18n="storyStat1Sub">Keeping the real Tamil flavour alive</span>
+          </div>
+          <div>
+            <strong data-i18n="storyStat2Title">Personal Service</strong>
+            <span data-i18n="storyStat2Sub">Talk to us and order on WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Why Choose Al-Hameed? Section -->
+  <section class="section section-tinted" id="why">
+    <div class="wrap">
+      <header class="section-header">
+        <span class="eyebrow-tag" data-i18n="whyEyebrow">WHY CHOOSE US</span>
+        <h2 data-i18n="whyHeading">Why Choose Al-Hameed?</h2>
+        <p data-i18n="whySub">
+          Every pack shows our care for purity, tradition and good quality.
+        </p>
+      </header>
+
+      <div class="pillars-grid" id="pillarsGrid"></div>
+    </div>
+  </section>
+
+  <!-- How to order -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <header class="section-header">
+        <span class="eyebrow-tag" data-i18n="howEyebrow">EASY ORDERING</span>
+        <h2 data-i18n="howHeading">Order in 3 easy steps</h2>
+        <p data-i18n="howSub">No app, no sign-up. Just send a WhatsApp message.</p>
+      </header>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3 data-i18n="step1Title">Choose your product</h3>
+          <p data-i18n="step1Desc">Look at our products and pick the flour or kanji podi you like.</p>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3 data-i18n="step2Title">Message us on WhatsApp</h3>
+          <p data-i18n="step2Desc">Ask any question, or place your order. Tell us the product, pack size and how many. We reply with the price and delivery details.</p>
+        </div>
+        <div class="step">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3 data-i18n="step3Title">Get it fresh</h3>
+          <p data-i18n="step3Desc">Once confirmed, we pack it fresh and send it to your home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Direct WhatsApp Contact Section -->
+  <section class="whatsapp-cta" id="contact">
+    <div class="wrap cta-box">
+      <span class="cta-kicker" data-i18n="ctaKicker">ENQUIRE OR ORDER ON WHATSAPP</span>
+      <h2 data-i18n="ctaHeading">Bring Al-Hameed Taste to Your Home</h2>
+      <p data-i18n="ctaDesc">
+        Want to ask about our products, pack sizes, price or delivery? Or ready to buy? Message us on WhatsApp. We will help you choose and place your order.
+      </p>
+      <div class="cta-actions">
+        <a class="btn btn-wa btn-lg" href="#" data-wa-preset="footer">
+          <svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>
+          <span data-i18n="ctaWaBtn">Enquire &amp; Order on WhatsApp</span>
+        </a>
+        <a class="btn btn-ghost-light btn-lg" href="tel:+919788493839">
+          <span data-i18n="ctaPhone">Call Us: +91 97884 93839</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <strong data-i18n="footerBrand">Al-Hameed · அல்ஹமீது</strong>
+        <p data-i18n="footerSub">Traditional Tamil Health Mixes &amp; Flours</p>
+      </div>
+      <div class="footer-details">
+        <span>FSSAI Reg. No. 22423332000108</span>
+        <span>WhatsApp &amp; Care: <a href="tel:+919788493839">+91 97884 93839</a></span>
+        <span>© <span id="yr"></span> Al-Hameed. <span data-i18n="rights">All rights reserved.</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Pill (Desktop/Tablet) -->
+  <a class="wa-float" href="#" data-wa-preset="float" aria-label="Enquire on WhatsApp">
+    <svg aria-hidden="true"><use href="#wa"/></svg>
+    <span data-i18n="floatLabel">Enquire &amp; Order</span>
+  </a>
+
+  <!-- Mobile Sticky Bottom WhatsApp Bar -->
+  <div class="mobile-sticky-wa" aria-label="Quick WhatsApp Enquiry">
+    <a class="btn btn-wa btn-full" href="#" data-wa-preset="float">
+      <svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>
+      <span data-i18n="mobileStickyWa">Enquire &amp; Order on WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Product Details Modal (No Prices, No Prep Steps, No Secret Proportions) -->
+  <div class="modal-overlay" id="modalOverlay" hidden></div>
+  <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close product details">&times;</button>
+    <div class="modal-layout" id="modalBody"></div>
+  </div>
+
+  <!-- WhatsApp Vector Icon -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 32 32">
+      <path fill="currentColor" d="M16.04 3C9.4 3 4 8.38 4 15.01c0 2.12.55 4.19 1.6 6.01L4 29l8.17-1.57a12.03 12.03 0 0 0 3.87.63h.01C22.69 28.06 28 22.66 28 16.03 28 9.4 22.68 3 16.04 3zm0 22.03h-.01c-1.18 0-2.34-.32-3.35-.92l-.24-.14-4.85.93.97-4.72-.16-.25a9.94 9.94 0 0 1-1.54-5.31c0-5.5 4.49-9.97 10.02-9.97 2.67 0 5.18 1.04 7.06 2.93a9.9 9.9 0 0 1 2.92 7.05c0 5.5-4.5 9.4-9.82 9.4zm5.48-7.46c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15s-.78.98-.96 1.18c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.49-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.25-.24-.59-.49-.51-.68-.52h-.58c-.2 0-.52.07-.8.37s-1.05 1.03-1.05 2.5 1.08 2.9 1.23 3.1c.15.2 2.12 3.23 5.14 4.53.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.12-.28-.2-.58-.35z"/>
+    </symbol>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
